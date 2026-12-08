@@ -12,6 +12,6 @@ Computer Engineering student at **College of the Canyons** (Santa Clarita, CA), 
 C · C++ (Arduino) · Arduino / microcontrollers · motor drivers · sensors · AutoCAD · Tinkercad · 3D printing · Git
 
 ### 📫 Connect
-LinkedIn: *coming soon*
+[LinkedIn](https://www.linkedin.com/in/dylan-hurtado-270996454)
 
 *Currently looking for a summer 2027 engineering internship.*
